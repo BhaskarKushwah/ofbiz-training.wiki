@@ -1,6 +1,6 @@
 Welcome to the ofbiz-training wiki!
 
-   # "Party"
+   # Party
    	{
    	"partyId":"10001"
 	"firstName":"Bhaskar",
@@ -15,13 +15,13 @@ Welcome to the ofbiz-training wiki!
 		{
 		“roleTypeId” : “Customer”
 		}	
- # “contactMech”	
+ # contactMech	
 		{
 		“contactMechId” : “CM01”,
 		“contactMechTypeId” : “POSTAL_ADDRESS”
 		}
 
- # "postalAddress”
+ # postalAddress
                 {
 			“contactMechId” : “CM01”,
 			“toName”: “bhaskar kushwah”,
@@ -32,36 +32,36 @@ Welcome to the ofbiz-training wiki!
 			“stateProvinceGeoId” : “MP”
 		},
 		
- # “partyContactMech” 
+ # partyContactMech 
 			{
 			“partyId” : “10001”,
 			“contactMechId” : “CM01”
 			“fromDate” : “2022-07-29 00:00:00.000”
 			}
- # "ContactMech” 
+ # ContactMech
 			{
 			“contactMechId” : “GL1”,
 			“contactMechTypeId”:“GERNRAL_LOCATION”,
 			}
- # “PartyContactMech” 
+ # PartyContactMech 
 			{
 			“partyId” : “10001”,
 			“contactMechId” : “GL1”
 			“fromDate” : “2022-07-29 00:00:00.000” 
 			}
- # “ContactMech” 
+ # ContactMech
 			{
 			“contactMechId” : “GL1”,
 			“contactMechTypeId”:“GERNRAL_LOCATION”,
 			}
-# “PartyContactMech” :
+# PartyContactMech
 			{
 			“partyId” : “10001”,
 			“contactMechId” : “GL1”
 			“fromDate” : “2022-07-29 00:00:00.000” 
 			}
 
-# "GERNRAL_LOCATION" :
+# GERNRAL_LOCATION
 		{
 			"name":"Hotwax Systems"
 			"houseNo":"80",
