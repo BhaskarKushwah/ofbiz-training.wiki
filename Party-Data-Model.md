@@ -11,7 +11,7 @@ Welcome to the ofbiz-training wiki!
 	"weight":"55",
 	"occupation”:" Enterprise Java Developer"
 	}
- # "roleType”
+ # roleType
 		{
 		“roleTypeId” : “Customer”
 		}	
