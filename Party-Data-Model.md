@@ -76,17 +76,25 @@ Welcome to the ofbiz-training wiki!
 
 }
 Queries to insert the data
-01:-Insert into Person (party_Id,first_Name,last_Name,gender,birth_Date,height,weight,Occupation) VALUES(‘10001’,‘Bhasakar’,‘Kushwah',‘M’,‘1999-05-04’,170,55,‘Enterprise Java Developer’)
+01:-Insert into Person (party_Id,first_Name,last_Name,gender,birth_Date,height,weight,Occupation)VALUES(‘10001’,‘Bhasakar’,‘Kushwah',‘M’,‘1999-0504’,170,55,‘Enterprise Java Developer’)
 02:-Insert into Role_Type(role_Type_Id) VALUES (‘Employee’)
-03:-Insert into Party_Role (party_Id,role_Type_Id)VALUES(‘10001’,‘Emplouyee’)
+
+03:-Insert into Party_Role (party_Id,role_Type_Id)VALUES(‘10001’,‘Employee)
+
 04:-insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values(‘CM01’,‘POSTAL_ADDRESS’)
+
 05:-insert into Postal_Address(contact_Mech_Id,to_Name,address1,city,postal_Code,country_Geo_Id,state_Province_Geo_Id) values (‘CMO1’,‘Bhaskar Kushwah','khargone’,‘Khargone’,‘451001’,‘IND’,‘MP’)
+
 06:-insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values(‘10001’,‘CM01’,‘2022-07-29 00:00:00.000’)
 
 07:-Insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values(‘GL01’,‘POSTAL_ADDRESS’)
+
 08:-Insert into Postal_Address(contact_Mech_Id,to_Name,address1,city,postal_Code,country_Geo_Id,state_Province_Geo_Id)VALUES (‘GL01’,‘Hotwax Systems','Scheme Number 78 Part II, Vijay Nagar’,‘Indore’,‘452010’,‘IND’,‘MP’)
+
 09:-Insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values(‘10001’,‘GL01’,‘2022-07-29 00:00:00.000)
+
 10:-insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID,info_String) values(‘E01’,‘EMAIL_ADDRESS’,‘bhsakar@gmail.com’)
+
 11:-Insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values(‘10001’,‘E01’,‘2022-07-29 00:00:00.000’)
 
 
