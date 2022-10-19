@@ -4,8 +4,13 @@ This type of relationship exists when each of the records of the first table can
 
 
 Ofbiz example 
+
 OrderTypeAttr
+
 OrderAdjustmentTypeAttr
+
 OrderItemTypeAttr
+
 WorkEffortTypeAttr
+
 PartyTyoeAttr
