@@ -1,23 +1,40 @@
+
+***
 {[
 orderId: 00001
+
 orderName: sample order
+
 orderTypeId : SALES_ORDER
+
 orderDate : 2021-10-25 09:00:00
+
 statusId :ORDER_APPROVED
+
 currencyUom :USD
+
 productStoreId :9999
+
 originFacilityId :Facility1
+
 remainingSubTotal :900
+
 grandtotal :1000
 }]
 
 {[
 orderId : 00001
+
 orderitemseqId : 00011
+
 productId :00111
+
 itemdescription : mobile
+
 quantity : 1
+
 unitamount  :1000
+
 ]}
 
 
