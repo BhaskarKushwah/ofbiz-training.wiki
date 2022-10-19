@@ -93,7 +93,7 @@ Queries to insert the data
 
 09:-Insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values(‘10001’,‘GL01’,‘2022-07-29 00:00:00.000)
 
-10:-insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID,info_String) values(‘E01’,‘EMAIL_ADDRESS’,‘gawhade@gmail.com’)
+10:-insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID,info_String) values(‘E01’,‘EMAIL_ADDRESS’,‘bhaskar@gmail.com’)
 
 11:-Insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values(‘10001’,‘E01’,‘2022-07-29 00:00:00.000’)
 
